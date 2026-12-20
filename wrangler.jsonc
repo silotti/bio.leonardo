@@ -1,0 +1,10 @@
+
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "bio.leonardo",
+  "compatibility_date": "2026-12-14",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public"
+  }
+}
